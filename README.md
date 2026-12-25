@@ -2,7 +2,6 @@
 
 A real-time debate platform with AI-powered moderation, featuring toxicity detection, logical fallacy identification, and RAG-based fact-checking.
 
-![Zync Platform](https://via.placeholder.com/1200x630/0A0A0A/6366F1?text=Zync+Debate+Moderator)
 
 ## ✨ Features
 
